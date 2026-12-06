@@ -21,6 +21,12 @@ const catalog = {
       ["Water droplets appear on the outside of a cold glass.", "What process turns nearby water vapour into those droplets?", ["condensation"], "The water in the air changes from a gas into a liquid.", "Condensation forms liquid droplets when water vapour cools."],
       ["Warm, humid air meets a cool mirror and tiny droplets collect on it.", "Which process makes the mirror mist over?", ["condensation"], "Was the water liquid or vapour before it met the mirror?", "Water vapour condenses into liquid droplets on the cool mirror."]
     ]}
+  }},
+  clock: {title: "Telling time", lesson: {
+    analogue: {name: "Reading an analogue clock", level: 0, tasks: [
+      ["The short hour hand points to 3 and the long minute hand points straight up to 12.", "What time does the clock show?", ["3:00", "3 o'clock", "three o'clock", "3"], "When the minute hand points to 12, it is an exact hour.", "The hour hand on 3 and minute hand on 12 mean 3:00."],
+      ["The short hour hand is halfway between 7 and 8, and the long minute hand points straight down to 6.", "What time is it?", ["7:30", "half past 7", "half past seven"], "Each number on the clock face is 5 minutes, so 6 means 30 minutes.", "Halfway past 7 with the minute hand on 6 is 7:30."]
+    ]}
   }}
 };
 function sessionKey(id) {
